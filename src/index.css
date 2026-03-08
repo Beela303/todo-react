@@ -148,7 +148,8 @@ body {
 /* End global styles */
 /* General app styles */
 .todoapp {
-  background: white;
+  background-color: whitesmoke;
+  color: #4d4d4d;
   box-shadow:
     0 2px 4px 0 rgb(0 0 0 / 20%),
     0 2.5rem 5rem 0 rgb(0 0 0 / 10%);
@@ -156,6 +157,7 @@ body {
   padding: 1rem;
   position: relative;
 }
+
 @media screen and (width >= 550px) {
   .todoapp {
     padding: 4rem;
